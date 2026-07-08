@@ -23,7 +23,7 @@ export const projects: CaseStudy[] = [
     liveUrl: "https://dashboard.gosource.app/market",
     repoUrl: "https://github.com/ipcafrica/gosource-admin-v2",
     period: "2025 to Present",
-    role: "Frontend Engineer (leading frontend)",
+    role: "Senior Frontend Engineer",
     featured: true,
     overview:
       "GoSource is IPC's tech-driven procurement platform that helps food businesses run sourcing, storage, and delivery in one place, connecting buyers with suppliers and giving operations teams real-time visibility.",
@@ -77,7 +77,7 @@ export const projects: CaseStudy[] = [
     liveUrl: "https://app.relaypilot.com/create-account",
     repoUrl: "https://github.com/ipcafrica/relay-frontend",
     period: "2025 to Present",
-    role: "Frontend Engineer",
+    role: "Senior Frontend Engineer",
     featured: true,
     overview:
       "Relay Pilot coordinates deliveries across logistics companies, riders, and businesses, with real-time trip tracking, role-based dashboards, and an in-app messaging experience built for the field.",

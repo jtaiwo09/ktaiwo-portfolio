@@ -9,7 +9,7 @@ import type { ExperienceItem } from "@/types";
  */
 export const experience: ExperienceItem[] = [
   {
-    role: "Frontend Engineer (leading frontend)",
+    role: "Senior Frontend Engineer",
     company: "Independent Purchasing Company (IPC)",
     companyUrl: "https://www.ipc-africa.com/",
     location: "Lagos, Nigeria",
@@ -31,7 +31,7 @@ export const experience: ExperienceItem[] = [
     stack: ["Vue.js", "Nuxt.js", "TypeScript", "Tailwind CSS", "Pinia", "WebSockets"],
   },
   {
-    role: "Frontend Engineer",
+    role: "Senior Frontend Engineer",
     company: "Wosom Technologies",
     location: "Cyprus (Remote)",
     duration: "May 2024 to Feb 2025",

@@ -11,7 +11,7 @@ export const ogImage =
 
 /** Site-wide SEO description. */
 export const siteDescription =
-  "Taiwo Joseph is a frontend engineer with 5+ years building fast, reliable web products across FinTech, payments, PropTech, logistics, and B2B marketplaces, leading frontend architecture and shipping production-grade user experiences.";
+  "Taiwo Joseph is a senior frontend engineer with 5+ years building fast, reliable web products across FinTech, payments, PropTech, logistics, and B2B marketplaces, leading frontend architecture and shipping production-grade user experiences.";
 
 /** Topics for structured data (schema.org knowsAbout). */
 export const knowsAbout = [
@@ -30,7 +30,7 @@ export const knowsAbout = [
 
 export const profile: Profile = {
   name: "Taiwo Joseph",
-  role: "Frontend Lead & Technical Lead",
+  role: "Senior Frontend Engineer",
   tagline:
     "I build fast, reliable web products for FinTech, marketplaces, and logistics.",
   location: "Lagos, Nigeria · Available worldwide",
@@ -54,7 +54,7 @@ export const profile: Profile = {
  * Hero positioning paragraph, answers "why hire me" in the first few seconds.
  */
 export const positioning =
-  "Frontend engineer with 5+ years turning complex business requirements into scalable, production-grade user experiences. I've led frontend across FinTech, payments, PropTech, logistics, and B2B marketplaces, shipping real-time platforms, secure payment and escrow flows, and high-performance dashboards used by businesses and their customers.";
+  "Senior frontend engineer with 5+ years turning complex business requirements into scalable, production-grade user experiences. I've led frontend across FinTech, payments, PropTech, logistics, and B2B marketplaces, shipping real-time platforms, secure payment and escrow flows, and high-performance dashboards used by businesses and their customers.";
 
 export const industries = [
   "FinTech & Payments",

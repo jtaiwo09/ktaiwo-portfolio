@@ -3,7 +3,7 @@ import { profile, siteUrl } from "@/data/profile";
 import { industries } from "@/data/profile";
 
 /** Branded social share card, generated at build time. */
-export const alt = "Taiwo Joseph, Frontend Engineer";
+export const alt = "Taiwo Joseph, Senior Frontend Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

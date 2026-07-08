@@ -1,5 +1,5 @@
-Joseph Taiwo
-Frontend Engineer
+Taiwo Joseph
+Senior Frontend Engineer
 ktaiwo660@gmail.com | +234 706 772 9362
 linkedin.com/in/taiwo-joseph-55214b7b | ktaiwo.vercel.app
 
@@ -8,9 +8,9 @@ Dear Vatebra Hiring Team,
 
 Over the past five years, I've built and scaled frontend applications across fintech, procurement, logistics, payments, and proptech, always with a focus on performance, reliability, security, and user experience. I'm excited by the opportunity to bring that experience to Vatebra, where those same qualities are fundamental to the business.
 
-As a Frontend Developer at IPC, I lead the frontend architecture for products such as GoSource, a large-scale B2B procurement platform, and Relay, a real-time logistics platform. I work closely with product, design, and backend teams to translate complex, business-critical requirements into responsive, accessible, and maintainable applications, while holding a high bar for code quality and long-term scalability.
+As a Senior Frontend Engineer at IPC, I lead the frontend architecture for products such as GoSource, a large-scale B2B procurement platform, and Relay, a real-time logistics platform. I work closely with product, design, and backend teams to translate complex, business-critical requirements into responsive, accessible, and maintainable applications, while holding a high bar for code quality and long-term scalability.
 
-My fintech and payments experience runs deep. On Resolve, a custodial crypto wallet, I integrated financial APIs, real-time market data, secure authentication, and multi-step transaction workflows. On CitiTasker, I designed and implemented escrow and payment flows with Paystack, gaining hands-on experience shipping secure, reliable financial products. At Wosom Technologies, I reduced API requests by 60% and improved application load time by 40% through caching, code splitting, and performance optimization, the kind of measurable impact I aim to repeat. Earlier, as Lead Frontend Developer at Spleet Africa, I established frontend standards, mentored engineers, and drove technical decisions that supported product growth at scale.
+My fintech and payments experience runs deep. On Resolve, a custodial crypto wallet, I integrated financial APIs, real-time market data, secure authentication, and multi-step transaction workflows. On CitiTasker, I designed and implemented escrow and payment flows with Paystack, gaining hands-on experience shipping secure, reliable financial products. At Wosom Technologies, I reduced API requests by 60% and improved application load time by 40% through caching, code splitting, and performance optimization, the kind of measurable impact I aim to repeat. Earlier, as Lead Frontend Engineer at Spleet Africa, I established frontend standards, mentored engineers, and drove technical decisions that supported product growth at scale.
 
 One area where I've become especially effective is applying modern AI-assisted workflows to accelerate delivery. From design interpretation and component generation to architecture planning, documentation, and testing, I use these tools strategically to remove repetitive work and free up time for the engineering decisions that matter most. The goal is not simply to ship faster, but to move faster while upholding the quality, performance, security, accessibility, and testing standards expected in production systems.
 
@@ -19,4 +19,4 @@ What draws me to Vatebra is the chance to build products where reliability, secu
 Thank you for your time and consideration.
 
 Sincerely,
-Joseph Taiwo
+Taiwo Joseph
