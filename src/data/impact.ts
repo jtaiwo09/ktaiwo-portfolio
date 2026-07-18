@@ -10,7 +10,7 @@ import type { FeatureItem } from "@/types";
 
 /** Short product-minded lead line for the Impact section. */
 export const impactIntro =
-  "I don't just build frontends, I help businesses solve real problems and ship products people rely on. Here's the kind of impact that looks like.";
+  "I don't just build frontends, I help businesses solve problems and ship products people rely on. Here's the kind of impact that looks like.";
 
 /**
  * Outcome-focused highlights (impact + career milestones in one place).
