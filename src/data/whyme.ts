@@ -10,7 +10,7 @@ import type { Differentiator } from "@/types";
 
 export const differentiators: Differentiator[] = [
   {
-    title: "5+ years in complex domains",
+    title: "6+ years in complex domains",
     description:
       "FinTech, payments, crypto, PropTech, logistics, and B2B marketplaces. I've shipped where correctness, security, and scale actually matter.",
     icon: FiTrendingUp,

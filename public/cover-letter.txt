@@ -6,7 +6,7 @@ linkedin.com/in/taiwo-joseph-55214b7b | ktaiwo.vercel.app
 
 Dear Vatebra Hiring Team,
 
-Over the past five years, I've built and scaled frontend applications across fintech, procurement, logistics, payments, and proptech, always with a focus on performance, reliability, security, and user experience. I'm excited by the opportunity to bring that experience to Vatebra, where those same qualities are fundamental to the business.
+Over the past six years, I've built and scaled frontend applications across fintech, procurement, logistics, payments, and proptech, always with a focus on performance, reliability, security, and user experience. I'm excited by the opportunity to bring that experience to Vatebra, where those same qualities are fundamental to the business.
 
 As a Senior Frontend Engineer at IPC, I lead the frontend architecture for products such as GoSource, a large-scale B2B procurement platform, and Relay, a real-time logistics platform. I work closely with product, design, and backend teams to translate complex, business-critical requirements into responsive, accessible, and maintainable applications, while holding a high bar for code quality and long-term scalability.
 

@@ -1,5 +1,4 @@
 import Hero from "@/components/sections/Hero";
-import Impact from "@/components/sections/Impact";
 import About from "@/components/sections/About";
 import HowIWork from "@/components/sections/HowIWork";
 import Experience from "@/components/sections/Experience";
@@ -14,7 +13,7 @@ const Page = () => {
   return (
     <main>
       <Hero />
-      <Impact />
+      {/* <Impact /> */}
       <About />
       <HowIWork />
       <Experience />

@@ -11,7 +11,7 @@ export const ogImage =
 
 /** Site-wide SEO description. */
 export const siteDescription =
-  "Taiwo Joseph is a senior frontend engineer with 5+ years building fast, reliable web products across FinTech, payments, PropTech, logistics, and B2B marketplaces, leading frontend architecture and shipping production-grade user experiences.";
+  "Taiwo Joseph is a senior frontend engineer with 6+ years building fast, reliable web products across FinTech, payments, PropTech, logistics, and B2B marketplaces, leading frontend architecture and shipping production-grade user experiences.";
 
 /** Topics for structured data (schema.org knowsAbout). */
 export const knowsAbout = [
@@ -37,7 +37,7 @@ export const profile: Profile = {
   availability: "Available for new product work",
   email: "ktaiwo660@gmail.com",
   phone: "+234 706 772 9362",
-  resumeUrl: "/cv.pdf",
+  resumeUrl: "/Taiwo-Joseph-Résumé.pdf",
   socials: [
     { name: "GitHub", href: "https://github.com/jtaiwo09", icon: FaGithub },
     {
@@ -54,7 +54,7 @@ export const profile: Profile = {
  * Hero positioning paragraph, answers "why hire me" in the first few seconds.
  */
 export const positioning =
-  "Senior frontend engineer with 5+ years turning complex business requirements into scalable, production-grade user experiences. I've led frontend across FinTech, payments, PropTech, logistics, and B2B marketplaces, shipping real-time platforms, secure payment and escrow flows, and high-performance dashboards used by businesses and their customers.";
+  "Senior Frontend Engineer with 6+ years of experience building production-grade web applications across fintech, payments, logistics, proptech, and B2B marketplaces. My work spans frontend architecture, complex application workflows, real-time systems, and secure transaction experiences, with a focus on building reliable software that scales with both products and teams.";
 
 export const industries = [
   "FinTech & Payments",

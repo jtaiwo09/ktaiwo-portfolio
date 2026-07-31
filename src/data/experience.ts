@@ -28,7 +28,14 @@ export const experience: ExperienceItem[] = [
       "Delivered real-time messaging (chat, typing indicators, unread counts, notifications) with efficient state management.",
       "Cut perceived load on data-heavy views through lazy loading and optimized rendering.",
     ],
-    stack: ["Vue.js", "Nuxt.js", "TypeScript", "Tailwind CSS", "Pinia", "WebSockets"],
+    stack: [
+      "Vue.js",
+      "Nuxt.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Pinia",
+      "WebSockets",
+    ],
   },
   {
     role: "Senior Frontend Engineer",
@@ -54,7 +61,7 @@ export const experience: ExperienceItem[] = [
     company: "Spleet Africa",
     companyUrl: "https://spleet.africa",
     location: "Lagos, Nigeria",
-    duration: "Nov 2021 to Apr 2024",
+    duration: "Nov 2020 to Apr 2024",
     summary:
       "Led frontend for a PropTech rental platform, building the marketplace, tenant verification, and a rental-financing (credit) product while establishing the team's engineering standards.",
     contributions: [
