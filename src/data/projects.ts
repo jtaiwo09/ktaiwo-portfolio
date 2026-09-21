@@ -122,69 +122,69 @@ export const projects: CaseStudy[] = [
       { label: "Database", note: "Trips, users, messages" },
     ],
   },
-  // {
-  //   slug: "resolve",
-  //   name: "Resolve",
-  //   category: "FinTech · Custodial Crypto Wallet",
-  //   industry: "FinTech / Crypto",
-  //   targetUsers: "Retail crypto users holding and moving funds",
-  //   businessGoals:
-  //     "Let users custody balances and transact with live, trustworthy market data, securely.",
-  //   image: "/images/resolve.png",
-  //   tagline:
-  //     "Custodial crypto wallet with live market data, secure transaction flows, and fraud controls.",
-  //   liveUrl: "https://resolve-web-app-dev.vercel.app",
-  //   repoUrl: "https://github.com/OmeriHQ/resolve-web-app",
-  //   period: "2025 (Contract)",
-  //   role: "Frontend Engineer (Contract)",
-  //   featured: true,
-  //   overview:
-  //     "Resolve is a custodial crypto wallet letting users hold balances, track live markets, and move funds securely, built on the Quidax API with real-time pricing.",
-  //   problem:
-  //     "Financial products demand a frontend that is correct, secure, and trustworthy under real money movement, with live data, tight auth, and defenses against abuse.",
-  //   solution: [
-  //     "Built the wallet UI integrating the Quidax API for balances and transactions.",
-  //     "Implemented real-time price updates over WebSockets for live market data.",
-  //     "Designed a secure architecture with IP whitelisting and geo controls.",
-  //     "Contributed to fraud-detection workflows on the client.",
-  //   ],
-  //   challenges: [
-  //     "Presenting real-time financial data accurately without flicker or stale state.",
-  //     "Building authentication and transaction flows that are secure by default.",
-  //     "Surfacing risk and fraud signals without harming legitimate users.",
-  //   ],
-  //   results: [
-  //     "A live, trustworthy wallet experience backed by real-time market data.",
-  //     "Hardened access via IP whitelisting and geo controls.",
-  //     "Client-side guardrails contributing to fraud prevention.",
-  //   ],
-  //   takeaways: [
-  //     "In FinTech, 'correct and secure' is the feature: polish comes after trust.",
-  //     "Real-time financial UIs need explicit state for loading, stale, and error.",
-  //   ],
-  //   stack: [
-  //     "Next.js",
-  //     "TypeScript",
-  //     "WebSockets",
-  //     "Quidax API",
-  //     "Tailwind CSS",
-  //   ],
-  //   architecture: [
-  //     {
-  //       label: "Next.js Web App",
-  //       note: "Wallet UI · secure auth · transaction flows",
-  //     },
-  //     {
-  //       label: "BFF / API Routes",
-  //       note: "Session, request signing, access guards",
-  //     },
-  //     {
-  //       label: "Quidax API (external)",
-  //       note: "Balances, orders, transactions",
-  //     },
-  //     { label: "WebSocket Price Feed", note: "Real-time market data" },
-  //   ],
-  // },
+  {
+    slug: "resolve",
+    name: "Resolve",
+    category: "FinTech · Custodial Crypto Wallet",
+    industry: "FinTech / Crypto",
+    targetUsers: "Retail crypto users holding and moving funds",
+    businessGoals:
+      "Let users custody balances and transact with live, trustworthy market data, securely.",
+    image: "/images/resolve.png",
+    tagline:
+      "Custodial crypto wallet with live market data, secure transaction flows, and fraud controls.",
+    liveUrl: "https://resolve-web-app-dev.vercel.app",
+    repoUrl: "https://github.com/OmeriHQ/resolve-web-app",
+    period: "2025 (Contract)",
+    role: "Frontend Engineer (Contract)",
+    featured: true,
+    overview:
+      "Resolve is a custodial crypto wallet letting users hold balances, track live markets, and move funds securely, built on the Quidax API with real-time pricing.",
+    problem:
+      "Financial products demand a frontend that is correct, secure, and trustworthy under real money movement, with live data, tight auth, and defenses against abuse.",
+    solution: [
+      "Built the wallet UI integrating the Quidax API for balances and transactions.",
+      "Implemented real-time price updates over WebSockets for live market data.",
+      "Designed a secure architecture with IP whitelisting and geo controls.",
+      "Contributed to fraud-detection workflows on the client.",
+    ],
+    challenges: [
+      "Presenting real-time financial data accurately without flicker or stale state.",
+      "Building authentication and transaction flows that are secure by default.",
+      "Surfacing risk and fraud signals without harming legitimate users.",
+    ],
+    results: [
+      "A live, trustworthy wallet experience backed by real-time market data.",
+      "Hardened access via IP whitelisting and geo controls.",
+      "Client-side guardrails contributing to fraud prevention.",
+    ],
+    takeaways: [
+      "In FinTech, 'correct and secure' is the feature: polish comes after trust.",
+      "Real-time financial UIs need explicit state for loading, stale, and error.",
+    ],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "WebSockets",
+      "Quidax API",
+      "Tailwind CSS",
+    ],
+    architecture: [
+      {
+        label: "Next.js Web App",
+        note: "Wallet UI · secure auth · transaction flows",
+      },
+      {
+        label: "BFF / API Routes",
+        note: "Session, request signing, access guards",
+      },
+      {
+        label: "Quidax API (external)",
+        note: "Balances, orders, transactions",
+      },
+      { label: "WebSocket Price Feed", note: "Real-time market data" },
+    ],
+  },
   {
     slug: "cititasker",
     name: "CitiTasker",
@@ -294,74 +294,156 @@ export const projects: CaseStudy[] = [
       { label: "Database", note: "Listings, tenants, transactions" },
     ],
   },
-  // {
-  //   slug: "videosqueeze",
-  //   name: "VideoSqueeze",
-  //   category: "Product · Developer Tooling & Media",
-  //   industry: "Developer Tools / Media",
-  //   targetUsers:
-  //     "Anyone who needs to shrink large screen recordings without uploading them to a cloud service",
-  //   businessGoals:
-  //     "Make compressing big videos fast and effortless while keeping files 100% private and on-device.",
-  //   image: "/images/videosqueeze.png",
-  //   tagline:
-  //     "Fully-local Mac video compressor with a Next.js marketing & download site — fast, private, open source.",
-  //   liveUrl: "https://videosqueeze-web.vercel.app",
-  //   repoUrl: "https://github.com/jtaiwo09/videosqueeze",
-  //   period: "2026",
-  //   role: "Frontend Engineer (web app & desktop UI) · Product Design",
-  //   featured: true,
-  //   overview:
-  //     "VideoSqueeze is a self-initiated product that compresses large screen recordings locally on a Mac — no uploads, no account. I built the full frontend: the Next.js marketing and download website, and the desktop app's React interface, from drag-and-drop and quality presets to a synchronized side-by-side video comparison player.",
-  //   problem:
-  //     "Most online compressors force you to upload multi-gigabyte recordings to a server — slow, bandwidth-heavy, and a privacy concern. The product needed a frontend that made on-device compression feel effortless for non-technical users, plus a fast, SEO-friendly site to distribute it.",
-  //   solution: [
-  //     "Built the marketing & download site in Next.js (App Router) — statically generated, with full SEO: metadata, Open Graph image, sitemap, robots, and SoftwareApplication JSON-LD. Deployed on Vercel.",
-  //     "Designed and built the desktop app's React UI: drag-and-drop intake, High/Medium/Low/Custom quality presets, an accurate pre-compression size estimate, and live encoding progress.",
-  //     "Engineered a synchronized dual-video comparison player — side-by-side and a draggable split-slider — with one shared transport and drift correction so both videos stay in lockstep.",
-  //     "Abstracted the work behind a TypeScript CompressionEngine interface so the same UI can drive native compression on desktop today and run in-browser (WebAssembly) when hosted later.",
-  //     "Designed a clean, dark, responsive interface and a reusable Tailwind design system shared across the app and the site.",
-  //   ],
-  //   challenges: [
-  //     "Building a frame-accurate, synchronized two-video player in React without drift or jank.",
-  //     "Designing a compression UX that's trustworthy for non-technical users — clear estimates, live progress, and a preview-before-you-save flow.",
-  //     "Keeping one React UI portable across two runtimes (native desktop and future in-browser) behind a single engine contract.",
-  //   ],
-  //   results: [
-  //     "A polished, fully responsive desktop UI plus a live, SEO-optimized download site shipped on Vercel.",
-  //     "Side-by-side comparison that lets users verify quality before committing — a real trust feature.",
-  //     "Open-sourced on GitHub with a versioned release; the engine abstraction keeps a future web build a UI-free swap.",
-  //   ],
-  //   takeaways: [
-  //     "A clean engine interface lets a single frontend target multiple runtimes without rewrites.",
-  //     "For a tool, trust is the UX: accurate estimates, visible progress, and verify-before-save matter more than chrome.",
-  //   ],
-  //   stack: [
-  //     "Next.js",
-  //     "React",
-  //     "TypeScript",
-  //     "Tailwind CSS",
-  //     "Tauri",
-  //     "FFmpeg",
-  //     "Vercel",
-  //   ],
-  //   architecture: [
-  //     {
-  //       label: "Next.js Download Site",
-  //       note: "App Router · SSG · SEO/OG/JSON-LD · Vercel",
-  //     },
-  //     {
-  //       label: "React Desktop UI (Tauri shell)",
-  //       note: "Drag-drop, presets, progress, compare player",
-  //     },
-  //     {
-  //       label: "CompressionEngine (TypeScript interface)",
-  //       note: "Native now · WebAssembly-ready for web",
-  //     },
-  //     {
-  //       label: "Local Compression (FFmpeg)",
-  //       note: "Hardware-accelerated · 100% offline",
-  //     },
-  //   ],
-  // },
+  {
+    slug: "tavi-dev-blog",
+    name: "Tavi / Dev",
+    category: "Content Platform · Developer Blog",
+    industry: "Technology / Developer Tools",
+    targetUsers:
+      "Developers, engineers, and technology enthusiasts interested in practical software engineering insights",
+    businessGoals:
+      "Create an open-space platform for sharing practical engineering knowledge while using the product as a hands-on environment for deepening backend engineering skills.",
+    image: "/images/tavi-dev.png",
+    tagline:
+      "Open-space developer blog built to share engineering insights while exploring NestJS, GraphQL, Prisma, and PostgreSQL.",
+    liveUrl: "https://tavi-blog.vercel.app",
+    repoUrl: "https://github.com/jtaiwo09/Tavi-dev-blog",
+    period: "2026",
+    role: "Full-Stack Engineer · Product Design",
+    featured: true,
+    overview:
+      "Tavi is an open-space blogging platform for sharing ideas around technology, software development, engineering, and practical lessons from building software. I built it primarily as a hands-on learning project to move beyond my usual frontend focus and explore backend architecture with NestJS, GraphQL, Prisma, and PostgreSQL.",
+    problem:
+      "As a frontend engineer, most of my backend experience had been centered around Express.js, Mongoose, and MongoDB. I wanted a practical project that would force me to work with a more structured backend architecture while also giving me a real product to build, use, and evolve.",
+    solution: [
+      "Designed and built an open-space blogging platform with a modern, responsive reading and publishing experience.",
+      "Built the backend with NestJS to explore modules, dependency injection, providers, controllers, services, guards, decorators, pipes, middleware, and interceptors.",
+      "Implemented REST and GraphQL APIs and explored how GraphQL entities map into the application layer.",
+      "Integrated Prisma with PostgreSQL and modeled one-to-one, one-to-many, and many-to-many relationships.",
+      "Implemented DTO-based validation and transformation to establish clear contracts for incoming API data.",
+      "Explored practical backend concerns including circular dependencies, Prisma 7, CommonJS/ESM compatibility, and PostgreSQL connection pooling.",
+    ],
+    challenges: [
+      "Adapting from Express's relatively unopinionated structure to NestJS's modular and dependency-injection-driven architecture.",
+      "Understanding how modules, providers, dependency lifecycles, and circular dependencies interact in a larger backend application.",
+      "Working through the differences between MongoDB document modeling and relational data modeling with PostgreSQL and Prisma.",
+      "Navigating the practical integration challenges around Prisma 7, CommonJS/ESM, and database connection management.",
+      "Designing a backend architecture that remains understandable while experimenting with both REST and GraphQL.",
+    ],
+    results: [
+      "A working blogging platform for publishing and sharing software engineering content.",
+      "Hands-on experience building a structured backend with NestJS rather than relying solely on Express.",
+      "Practical experience with GraphQL, Prisma, PostgreSQL, relational data modeling, validation, and dependency injection.",
+      "A deeper understanding of backend architectural trade-offs and separation of concerns.",
+      "A foundation for exploring NestJS microservices, messaging, event-driven architecture, and distributed systems next.",
+    ],
+    takeaways: [
+      "Working on a real product is one of the most effective ways to understand a new backend framework beyond its documentation.",
+      "NestJS's modular architecture and dependency injection provide a useful perspective on structuring larger backend applications.",
+      "Moving from document-oriented MongoDB to relational PostgreSQL modeling changes how application data and relationships need to be designed.",
+      "The goal of the project was not just to ship another blog, but to explore, build, break things, and understand how they work.",
+    ],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "NestJS",
+      "GraphQL",
+      "Prisma",
+      "PostgreSQL",
+      "Tailwind CSS",
+    ],
+    architecture: [
+      {
+        label: "Next.js Web App",
+        note: "App Router · SEO · responsive reading & publishing UI",
+      },
+      {
+        label: "NestJS Backend",
+        note: "Modules · DI · controllers · services · guards · pipes",
+      },
+      {
+        label: "GraphQL + REST APIs",
+        note: "Content, users, authentication, and application data",
+      },
+      {
+        label: "Prisma ORM",
+        note: "Relational modeling · validation · database access",
+      },
+      {
+        label: "PostgreSQL",
+        note: "Users, posts, relationships, and application data",
+      },
+    ],
+  },
+
+  {
+    slug: "videosqueeze",
+    name: "VideoSqueeze",
+    category: "Product · Developer Tooling & Media",
+    industry: "Developer Tools / Media",
+    targetUsers:
+      "Anyone who needs to shrink large screen recordings without uploading them to a cloud service",
+    businessGoals:
+      "Make compressing big videos fast and effortless while keeping files 100% private and on-device.",
+    image: "/images/videosqueeze.png",
+    tagline:
+      "Fully-local Mac video compressor with a Next.js marketing & download site — fast, private, open source.",
+    liveUrl: "https://videosqueeze-web.vercel.app",
+    repoUrl: "https://github.com/jtaiwo09/videosqueeze",
+    period: "2026",
+    role: "Frontend Engineer (web app & desktop UI) · Product Design",
+    featured: true,
+    overview:
+      "VideoSqueeze is a self-initiated product that compresses large screen recordings locally on a Mac — no uploads, no account. I built the full frontend: the Next.js marketing and download website, and the desktop app's React interface, from drag-and-drop and quality presets to a synchronized side-by-side video comparison player.",
+    problem:
+      "Most online compressors force you to upload multi-gigabyte recordings to a server — slow, bandwidth-heavy, and a privacy concern. The product needed a frontend that made on-device compression feel effortless for non-technical users, plus a fast, SEO-friendly site to distribute it.",
+    solution: [
+      "Built the marketing & download site in Next.js (App Router) — statically generated, with full SEO: metadata, Open Graph image, sitemap, robots, and SoftwareApplication JSON-LD. Deployed on Vercel.",
+      "Designed and built the desktop app's React UI: drag-and-drop intake, High/Medium/Low/Custom quality presets, an accurate pre-compression size estimate, and live encoding progress.",
+      "Engineered a synchronized dual-video comparison player — side-by-side and a draggable split-slider — with one shared transport and drift correction so both videos stay in lockstep.",
+      "Abstracted the work behind a TypeScript CompressionEngine interface so the same UI can drive native compression on desktop today and run in-browser (WebAssembly) when hosted later.",
+      "Designed a clean, dark, responsive interface and a reusable Tailwind design system shared across the app and the site.",
+    ],
+    challenges: [
+      "Building a frame-accurate, synchronized two-video player in React without drift or jank.",
+      "Designing a compression UX that's trustworthy for non-technical users — clear estimates, live progress, and a preview-before-you-save flow.",
+      "Keeping one React UI portable across two runtimes (native desktop and future in-browser) behind a single engine contract.",
+    ],
+    results: [
+      "A polished, fully responsive desktop UI plus a live, SEO-optimized download site shipped on Vercel.",
+      "Side-by-side comparison that lets users verify quality before committing — a real trust feature.",
+      "Open-sourced on GitHub with a versioned release; the engine abstraction keeps a future web build a UI-free swap.",
+    ],
+    takeaways: [
+      "A clean engine interface lets a single frontend target multiple runtimes without rewrites.",
+      "For a tool, trust is the UX: accurate estimates, visible progress, and verify-before-save matter more than chrome.",
+    ],
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Tauri",
+      "FFmpeg",
+      "Vercel",
+    ],
+    architecture: [
+      {
+        label: "Next.js Download Site",
+        note: "App Router · SSG · SEO/OG/JSON-LD · Vercel",
+      },
+      {
+        label: "React Desktop UI (Tauri shell)",
+        note: "Drag-drop, presets, progress, compare player",
+      },
+      {
+        label: "CompressionEngine (TypeScript interface)",
+        note: "Native now · WebAssembly-ready for web",
+      },
+      {
+        label: "Local Compression (FFmpeg)",
+        note: "Hardware-accelerated · 100% offline",
+      },
+    ],
+  },
 ];
