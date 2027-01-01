@@ -193,7 +193,7 @@ export const projects: CaseStudy[] = [
     targetUsers: "People outsourcing tasks and local service providers",
     businessGoals:
       "Enable trusted, escrow-backed transactions between strangers on a two-sided marketplace.",
-    image: "/images/cititasker.png",
+    image: "/images/cititasker2.png",
     tagline:
       "Task marketplace connecting people who need tasks done with local providers, with escrow-backed payments.",
     liveUrl: "https://www.cititasker.com",
@@ -303,7 +303,7 @@ export const projects: CaseStudy[] = [
       "Developers, engineers, and technology enthusiasts interested in practical software engineering insights",
     businessGoals:
       "Create an open-space platform for sharing practical engineering knowledge while using the product as a hands-on environment for deepening backend engineering skills.",
-    image: "/images/tavi-dev.png",
+    image: "/images/tavi-dev2.png",
     tagline:
       "Open-space developer blog built to share engineering insights while exploring NestJS, GraphQL, Prisma, and PostgreSQL.",
     liveUrl: "https://tavi-blog.vercel.app",
